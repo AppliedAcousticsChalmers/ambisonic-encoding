@@ -26,7 +26,7 @@ for n = 0 : N
     b_n(:, n+1) = 1i./kR.^2 .* 1./hankel_prime;
 
     if hankel_type == 1
-        b_n(:, n+1) =   4*pi * 1i^(-n) .* b_n(:, n+1);s
+        b_n(:, n+1) =   4*pi * 1i^(-n) .* b_n(:, n+1);
     elseif hankel_type == 2
         b_n(:, n+1) = - 4*pi * 1i^n    .* b_n(:, n+1);
     else 
